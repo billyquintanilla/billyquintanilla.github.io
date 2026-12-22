@@ -850,6 +850,4 @@ const unlockSound=()=>{if(soundUnlocked)return;soundUnlocked=true;setSoundButton
 document.querySelectorAll('.sound-btn').forEach(b=>b.addEventListener('click',unlockSound));
 ['pointerdown','touchstart','keydown'].forEach(e=>document.addEventListener(e,unlockSound,{passive:true}));
 </script>
-<audio id="musica-fondo" loop preload="none" src="assets/musica-fondo-final.mp3"></audio>
-<script>const mf=document.getElementById('musica-fondo');mf.volume=0.35;const foot=document.querySelector('footer');new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){mf.play().catch(()=>{})}else{mf.pause()}})},{threshold:0.15}).observe(foot);</script>
 </body></html>
