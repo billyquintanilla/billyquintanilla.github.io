@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#07030d"><meta name="color-scheme" content="dark">
 <title>B Production Entertainment | DJ Billy Quintanilla — Bodas y Quinceañeras MD DC VA</title>
 <meta name="description" content="DJ Billy Quintanilla y B Production Entertainment: bodas, quinceañeras y eventos en Maryland, Washington DC y Virginia. Sonido JBL, iluminación, chispas frías, robot LED y pista LED. Agenda 2027 abierta.">
 <style>
@@ -54,8 +54,6 @@ header{position:fixed;inset:0 0 auto;z-index:60;background:rgba(8,2,18,.94);bord
 .dock a{background:linear-gradient(180deg,#3b1166,#170433);border:1.5px solid #d4a017;color:#ffe98a;font-weight:900;font-size:.74rem;padding:11px 13px;border-radius:14px;text-align:center;box-shadow:0 8px 22px rgba(0,0,0,.6);animation:floaty 3.4s ease-in-out infinite}
 .dock a:nth-child(2){animation-delay:.4s}.dock a:nth-child(3){animation-delay:.8s}.dock a:nth-child(4){animation-delay:1.2s}.dock a:nth-child(5){animation-delay:1.6s}
 @keyframes floaty{50%{transform:translateX(-5px)}}
-.wafloat{position:fixed;left:14px;bottom:14px;z-index:56;background:#25d366;border-radius:999px;padding:12px 20px 12px 12px;display:flex;gap:9px;align-items:center;font-weight:900;box-shadow:0 10px 30px rgba(0,0,0,.6);animation:pulse 2.2s infinite}
-.wafloat img{width:30px;height:30px;background:#fff;border-radius:50%;padding:4px}
 /* services strip */
 .strip{background:linear-gradient(90deg,#2a0650,#4a0e7d,#2a0650);border-block:2px solid #d4a017;padding:18px}
 .strip div{max-width:1240px;margin:auto;display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
@@ -106,7 +104,6 @@ header{background:rgba(8,2,18,.9)}
 .strip{padding:22px 18px}.strip span{font-size:.8rem}
 .vcard{border-width:1px;box-shadow:0 8px 24px rgba(0,0,0,.45)}
 .dock{right:10px;gap:7px}.dock a{font-size:.68rem;padding:9px 10px;animation:none;background:rgba(23,4,51,.88)}
-.wafloat{animation:none;padding:10px 16px 10px 10px}
 .pack{animation:none}
 footer{padding-bottom:90px}
 @media(max-width:900px){.hero{padding-top:205px}.hero-vids{grid-template-columns:1fr 1fr}.dock{bottom:70px}}
@@ -142,8 +139,6 @@ header{position:relative;background:#05050a;border-bottom:1px solid rgba(212,160
 .main-menu a{padding:4px 2px}.main-menu a:hover{text-decoration:underline;text-underline-offset:5px}
 .m-white{color:#fff}.m-pink{color:#ff6fae}.m-purple{color:#b78cff}.m-cyan{color:#4fd8f2}.m-gold{color:#f2c14e}.m-green{color:#4fe3a5}
 .dock{display:none!important}
-.wafloat{width:54px;height:54px;padding:0;display:grid;place-items:center;border-radius:50%;right:16px;left:auto;bottom:16px;font-size:0}
-.wafloat img{width:30px;height:30px}
 .portada{background:#05050a}.portada img{display:block;width:100%;max-height:560px;object-fit:cover;object-position:center}
 .hero{background:linear-gradient(180deg,#141033,#0d0a26 70%,#07030d);padding:56px 20px 64px;text-align:center}
 .hero-pill{display:inline-block;border:1px solid rgba(242,193,78,.65);color:#f2d38a;border-radius:999px;padding:10px 22px;letter-spacing:2.5px;font-size:.78rem;font-weight:700}
@@ -175,11 +170,7 @@ section{padding:56px 18px;scroll-margin-top:20px}
 @media(hover:hover){#paquetes .pack:hover,#cotizar form:focus-within{animation-play-state:paused}}
 @media(prefers-reduced-motion:reduce){.head-logo,#paquetes .pack,#cotizar form{animation:none}html{scroll-behavior:auto}}
 /* v7 — WhatsApp flotante con número visible, despacito */
-.wafloat{width:auto;height:auto;left:auto;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:9px;background:#25d366;color:#fff;border-radius:999px;padding:9px 18px 9px 9px;font-size:1.02rem;font-weight:900;letter-spacing:.2px;text-decoration:none;box-shadow:0 12px 32px rgba(0,0,0,.55);animation:floatSlow 7s ease-in-out infinite;will-change:transform}
-.wafloat img{width:34px;height:34px;background:#fff;border-radius:50%;padding:5px;flex:0 0 auto}
-.wafloat span{white-space:nowrap}
-@media(max-width:700px){.wafloat{right:10px;bottom:calc(10px + env(safe-area-inset-bottom));padding:7px 14px 7px 7px;gap:7px;font-size:.92rem}.wafloat img{width:30px;height:30px}footer{padding-bottom:96px}}
-@media(prefers-reduced-motion:reduce){.wafloat{animation:none}}
+@media(max-width:700px){footer{padding-bottom:96px}}
 
 /* v8 — sin recuadro vacío: hero limpio, videos pegados a los botones */
 .agenda{display:none!important}
@@ -337,7 +328,6 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold);bo
 .corp{border-block:1px solid rgba(242,193,78,.30)}
 footer{background:linear-gradient(180deg,rgba(13,2,25,.96),#04020a);border-top-color:rgba(242,193,78,.62)}
 .final-cta{border-radius:28px}
-.wafloat{box-shadow:0 16px 42px rgba(0,0,0,.55),0 0 28px rgba(37,211,102,.30),inset 0 1px 0 rgba(255,255,255,.38)}
 
 @media(max-width:700px){
  body::before{background-size:54px 54px;opacity:.24}
@@ -585,13 +575,9 @@ h1,h2{letter-spacing:.02em;text-shadow:0 2px 0 rgba(120,53,15,.9),0 0 22px rgba(
 .kicker{font-size:1.05rem;letter-spacing:.14em}
 
 /* WhatsApp flotante mas llamativo */
-.wafloat{font-size:1.25rem!important;font-weight:900!important;padding:16px 22px!important;border:3px solid #bbf7d0!important;box-shadow:0 0 0 2px rgba(255,255,255,.35),0 0 34px rgba(37,211,102,.95),0 0 70px rgba(37,211,102,.55),0 22px 50px rgba(0,0,0,.6)!important;text-shadow:0 1px 2px rgba(0,0,0,.45)}
 .btn.wa{font-weight:900;box-shadow:0 0 26px rgba(37,211,102,.75),0 14px 34px rgba(0,0,0,.5)}
 
 @keyframes waPulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.75),0 0 34px rgba(37,211,102,.95)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0),0 0 54px rgba(37,211,102,.9)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0),0 0 34px rgba(37,211,102,.95)}}
-.wafloat{animation:waPulse 2.2s ease-out infinite}
-@media (prefers-reduced-motion:reduce){.wafloat{animation:none}}
-.wafloat{outline:3px solid #000!important;outline-offset:2px;filter:drop-shadow(0 0 18px rgba(37,211,102,.95)) drop-shadow(0 0 42px rgba(37,211,102,.65))}
 
 /* Casillas cotizacion colores */
 .steps .step:nth-child(1){background:linear-gradient(135deg,#f59e0b,#ef4444)!important;border:3px solid #fde68a!important;box-shadow:0 0 28px rgba(245,158,11,.75)}
@@ -608,6 +594,18 @@ h1,h2{letter-spacing:.02em;text-shadow:0 2px 0 rgba(120,53,15,.9),0 0 22px rgba(
 #corporativo .inner{background:radial-gradient(circle at 20% 0%,rgba(59,130,246,.55),transparent 55%),radial-gradient(circle at 85% 100%,rgba(245,158,11,.45),transparent 55%),rgba(15,23,42,.85)!important;border:3px solid #60a5fa!important;border-radius:28px;box-shadow:0 0 36px rgba(59,130,246,.6);padding:36px 22px}
 #corporativo h2{font-size:clamp(2.2rem,7vw,3.6rem)}
 .sound-btn[hidden]{display:none!important}.sound-btn{position:absolute;left:14px;bottom:52px;z-index:5;background:linear-gradient(90deg,#ff2d95,#7b2ff7);color:#fff;border:2px solid #ffe600;border-radius:999px;padding:10px 18px;font-weight:900;font-size:16px;box-shadow:0 0 18px #ff2d95;cursor:pointer}
+
+/* Anti-blanco iOS: fondo oscuro siempre + sin blur pesado que traba el pintado al bajar */
+html{background:#07030d!important;color-scheme:dark}
+body{background-color:#07030d!important;min-height:100%}
+body::before{display:none!important}
+*{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.vcard,.svc,.pack,.faq,form,.trust div,.step,.extra,.final-cta,.agenda2027{background-color:#14042b}
+.feature-vid .vcard.big .vwrap::before{filter:brightness(.48) saturate(1.2)}
+@media(max-width:820px){
+ .vcard,.svc,.pack,.trust div,.redes .soc,.main-menu a{animation:none!important;will-change:auto!important}
+ .head-logo,.dj-logo,.about-logo,footer .logo{will-change:auto!important}
+}
 </style></head><body>
 
 <header>
@@ -665,7 +663,7 @@ h1,h2{letter-spacing:.02em;text-shadow:0 2px 0 rgba(120,53,15,.9),0 0 22px rgba(
 
 <section id="quince" aria-label="Recuerdos de quince años"><p class="kicker">👑 Quince años</p><h2 class="gold">Recuerdos de quince años</h2>
 <p class="sub">La entrada, el vals, la hora loca y ese momento en que todo el salón se levanta. Tu noche de princesa, producida como concierto.</p>
-<div class="vgrid wide"><figure class="vcard"><div class="vwrap"><video controls playsinline preload="none" poster="assets/posters/19-eventos-quince-anos-ma-cruz-garcia--video-17.jpg?v=3" data-src="videos/19-eventos-quince-anos-ma-cruz-garcia--video-17.mp4"></video><button class="playbtn" aria-label="Reproducir Quince años de Ma. Cruz García">▶</button></div></figure><figure class="vcard"><div class="vwrap"><video controls playsinline preload="none" poster="assets/posters/08-eventos-bodas-y-quinceaneras--video-16-000.jpg?v=3" data-src="videos/08-eventos-bodas-y-quinceaneras-completo.mp4"></video><span class="badge">VIDEO COMPLETO</span><button class="playbtn" aria-label="Reproducir Bodas y quinceañeras">▶</button></div></figure><figure class="vcard"><div class="vwrap"><video controls playsinline preload="none" poster="assets/posters/38-eventos-el-publico-protagonista-quince--video-26-000.jpg?v=9" data-src="videos/38-eventos-el-publico-protagonista-quince-completo.mp4"></video><span class="badge">VIDEO COMPLETO</span><button class="playbtn" aria-label="Reproducir El público protagonista — Quince años">▶</button></div></figure><figure class="vcard"><div class="vwrap"><video controls playsinline preload="none" poster="assets/posters/45-quince-stefany.jpg?v=3" data-src="videos/45-quince-stefany.mp4"></video><button class="playbtn" aria-label="Reproducir Quince años de Stefany">▶</button></div></figure><figure class="vcard"><div class="vwrap"><video controls playsinline preload="none" poster="assets/posters/46-quince-vals.jpg?v=4" data-src="videos/46-quince-vals.mp4"></video><button class="playbtn" aria-label="Reproducir Quince años de Isabela Mondragón">▶</button></div></figure><figure class="vcard"><div class="vwrap"><video controls playsinline preload="none" poster="assets/posters/23-eventos-produccion-de-eventos--video-22.jpg?v=6" data-src="videos/23-eventos-produccion-de-eventos--video-22.mp4?v=2"></video><button class="playbtn" aria-label="Reproducir Quince años de Teresa Elizabeth">▶</button></div></figure><figure class="vcard"><div class="vwrap"><video controls playsinline preload="none" poster="assets/posters/65-quince-isabela-mondragon-completo.jpg" data-src="videos/65-quince-isabela-mondragon-completo.mp4"></video><span class="badge">VIDEO COMPLETO</span><button class="playbtn" aria-label="Reproducir Quince años de Isabela Mondragón — Video completo">▶</button></div></figure><figure class="vcard"><div class="vwrap"><video controls playsinline preload="none" poster="assets/posters/66-quince-katie-fuentes.jpg" data-src="videos/66-quince-katie-fuentes.mp4"></video><span class="badge">VIDEO COMPLETO</span><button class="playbtn" aria-label="Reproducir 15 años de Katie Fuentes">▶</button></div></figure><figure class="vcard"><div class="vwrap"><video controls playsinline preload="none" poster="assets/posters/72-quince-taca-taca.jpg?v=1" data-src="videos/72-quince-taca-taca.mp4"></video><button class="playbtn" aria-label="Reproducir El Taca Taca clásica — XV años">▶</button></div></figure><figure class="vcard"><div class="vwrap"><video controls playsinline preload="none" poster="assets/posters/74-quince-alisson.jpg?v=1" data-src="videos/74-quince-alisson.mp4"></video><span class="badge">VIDEO COMPLETO</span><button class="playbtn" aria-label="Reproducir 15 años de Alisson — Celebración cristiana">▶</button></div></figure><figure class="vcard"><div class="vwrap"><video controls playsinline preload="none" poster="assets/posters/10-eventos-luces-y-celebracion--video-02.jpg?v=3" data-src="videos/10-eventos-luces-y-celebracion--video-02.mp4"></video><button class="playbtn" aria-label="Reproducir Quince años de Keiri Ramírez">▶</button></div></figure><figure class="vcard"><div class="vwrap"><video controls playsinline preload="none" poster="assets/posters/20-eventos-una-clasica-que-conecta--video-continuo-06.jpg?v=6" data-src="videos/20-eventos-una-clasica-que-conecta--video-continuo-06.mp4"></video><button class="playbtn" aria-label="Reproducir Una clásica que no puede faltar">▶</button></div></figure></div></section>
+<div class="vgrid wide"><figure class="vcard"><div class="vwrap"><video controls playsinline preload="none" poster="assets/posters/19-eventos-quince-anos-ma-cruz-garcia--video-17.jpg?v=3" data-src="videos/19-eventos-quince-anos-ma-cruz-garcia--video-17.mp4"></video><button class="playbtn" aria-label="Reproducir Quince años de Ma. Cruz García">▶</button></div></figure><figure class="vcard"><div class="vwrap"><video controls playsinline preload="none" poster="assets/posters/08-eventos-bodas-y-quinceaneras--video-16-000.jpg?v=3" data-src="videos/08-eventos-bodas-y-quinceaneras-completo.mp4"></video><span class="badge">VIDEO COMPLETO</span><button class="playbtn" aria-label="Reproducir Bodas y quinceañeras">▶</button></div></figure><figure class="vcard"><div class="vwrap"><video controls playsinline preload="none" poster="assets/posters/45-quince-stefany.jpg?v=3" data-src="videos/45-quince-stefany.mp4"></video><button class="playbtn" aria-label="Reproducir Quince años de Stefany">▶</button></div></figure><figure class="vcard"><div class="vwrap"><video controls playsinline preload="none" poster="assets/posters/46-quince-vals.jpg?v=4" data-src="videos/46-quince-vals.mp4"></video><button class="playbtn" aria-label="Reproducir Quince años de Isabela Mondragón">▶</button></div></figure><figure class="vcard"><div class="vwrap"><video controls playsinline preload="none" poster="assets/posters/23-eventos-produccion-de-eventos--video-22.jpg?v=6" data-src="videos/38-eventos-el-publico-protagonista-quince-completo.mp4"></video><span class="badge">VIDEO COMPLETO</span><button class="playbtn" aria-label="Reproducir Quince años de Teresa Elizabeth — Video completo">▶</button></div></figure><figure class="vcard"><div class="vwrap"><video controls playsinline preload="none" poster="assets/posters/65-quince-isabela-mondragon-completo.jpg" data-src="videos/65-quince-isabela-mondragon-completo.mp4"></video><span class="badge">VIDEO COMPLETO</span><button class="playbtn" aria-label="Reproducir Quince años de Isabela Mondragón — Video completo">▶</button></div></figure><figure class="vcard"><div class="vwrap"><video controls playsinline preload="none" poster="assets/posters/66-quince-katie-fuentes.jpg" data-src="videos/66-quince-katie-fuentes.mp4"></video><span class="badge">VIDEO COMPLETO</span><button class="playbtn" aria-label="Reproducir 15 años de Katie Fuentes">▶</button></div></figure><figure class="vcard"><div class="vwrap"><video controls playsinline preload="none" poster="assets/posters/72-quince-taca-taca.jpg?v=1" data-src="videos/72-quince-taca-taca.mp4"></video><button class="playbtn" aria-label="Reproducir El Taca Taca clásica — XV años">▶</button></div></figure><figure class="vcard"><div class="vwrap"><video controls playsinline preload="none" poster="assets/posters/74-quince-alisson.jpg?v=1" data-src="videos/74-quince-alisson.mp4"></video><span class="badge">VIDEO COMPLETO</span><button class="playbtn" aria-label="Reproducir 15 años de Alisson — Celebración cristiana">▶</button></div></figure><figure class="vcard"><div class="vwrap"><video controls playsinline preload="none" poster="assets/posters/10-eventos-luces-y-celebracion--video-02.jpg?v=3" data-src="videos/10-eventos-luces-y-celebracion--video-02.mp4"></video><button class="playbtn" aria-label="Reproducir Quince años de Keiri Ramírez">▶</button></div></figure><figure class="vcard"><div class="vwrap"><video controls playsinline preload="none" poster="assets/posters/20-eventos-una-clasica-que-conecta--video-continuo-06.jpg?v=6" data-src="videos/20-eventos-una-clasica-que-conecta--video-continuo-06.mp4"></video><button class="playbtn" aria-label="Reproducir Una clásica que no puede faltar">▶</button></div></figure></div></section>
 <section id="sweet"><p class="kicker">✨ Sweet 16 · Dieciséis años · Graduaciones</p><h2 class="gold">Sweet 16 y graduaciones</h2>
 <p class="sub">Sweet sixteen, graduaciones y las clásicas que conectan generaciones en la misma pista.</p>
 <div class="vgrid"></div></section>
