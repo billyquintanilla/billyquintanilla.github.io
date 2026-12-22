@@ -799,4 +799,6 @@ document.getElementById('quote').addEventListener('submit',e=>{e.preventDefault(
 document.querySelectorAll('.sound-btn').forEach(b=>{b.addEventListener('click',()=>{const v=b.parentElement.querySelector('video');document.querySelectorAll('video[data-autoplay]').forEach(o=>{if(o!==v)o.muted=true});v.muted=!v.muted;v.dataset.sound=v.muted?'':'1';if(!v.muted){load(v);v.play().catch(()=>{})}b.textContent=v.muted?'🔊 Activar sonido':'🔇 Silenciar';});});
 window.soundUnlocked=false;const unlock=()=>{if(window.soundUnlocked)return;window.soundUnlocked=true;document.querySelectorAll('.sound-btn').forEach(b=>b.textContent='🔇 Silenciar');const v=document.querySelector('video[data-autoplay]');};['pointerdown','touchstart','keydown'].forEach(e=>document.addEventListener(e,unlock,{once:false,passive:true}));
 </script>
+<audio id="musica-fondo" loop preload="none" src="assets/musica-fondo-final.mp3"></audio>
+<script>const mf=document.getElementById('musica-fondo');mf.volume=0.35;const foot=document.querySelector('footer');new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){mf.play().catch(()=>{})}else{mf.pause()}})},{threshold:0.15}).observe(foot);</script>
 </body></html>
