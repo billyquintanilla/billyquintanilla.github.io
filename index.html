@@ -622,6 +622,11 @@ body::before{display:none!important}
 .head-logo,footer .logo{animation:logoGiraFuerte 6s ease-in-out infinite!important;transform-origin:center;backface-visibility:hidden}
 @keyframes logoGiraFuerte{0%,100%{transform:perspective(900px) rotateY(-58deg) translateY(0)}25%{transform:perspective(900px) rotateY(0deg) translateY(-6px)}50%{transform:perspective(900px) rotateY(58deg) translateY(0)}75%{transform:perspective(900px) rotateY(0deg) translateY(-6px)}}
 @media(max-width:820px){.head-logo,footer .logo{animation:logoGiraFuerte 6s ease-in-out infinite!important}}
+
+/* Sin casillas vacias al quitar videos */
+.vgrid{grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr))}
+.vgrid.wide{grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr))}
+.vcard:not(.big){content-visibility:visible!important;contain-intrinsic-size:none!important}
 </style>
 <style id="fix-revision">
 .vwrap video,.vcard.big video{object-fit:contain!important;background:#12042a}
