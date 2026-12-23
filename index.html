@@ -780,7 +780,7 @@ h1,h2,h3,.kicker,.sub,p,figcaption{overflow-wrap:break-word;max-width:100%}
 
 
 
-<div style="max-width:460px;margin:10px auto 30px"><figure class="vcard"><div class="vwrap"><video controls playsinline preload="none" data-poster="assets/posters/96-final-adictos-a-la-noche.jpg?v=1" data-src="videos/96-final-adictos-a-la-noche.mp4"></video><button class="playbtn" aria-label="Reproducir Adictos a la Noche">▶</button></div></figure></div>
+<div style="max-width:460px;margin:10px auto 30px"><figure class="vcard"><div class="vwrap"><video data-autoplay loop playsinline preload="none" data-poster="assets/posters/96-final-adictos-a-la-noche.jpg?v=1" data-src="videos/96-final-adictos-a-la-noche.mp4"></video><button class="sound-btn" type="button" hidden>🔊 Activar sonido</button></div></figure></div>
 <footer>
 <div class="final-cta"><h2 class="gold">¿Listo para apartar tu fecha?</h2><p>Cuéntanos tu fecha y tu ciudad, y te confirmamos disponibilidad.</p><a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/14107939919?text=Hola%20Billy%2C%20quiero%20apartar%20mi%20fecha">WhatsApp 410-793-9919</a></div>
 
@@ -859,6 +859,7 @@ requestSync();
 // Pequeños: play del cliente con controles completos (pausa/volumen/seek).
 document.querySelectorAll('.vcard:not(.big)').forEach(card=>{
  const v=card.querySelector('video'),b=card.querySelector('.playbtn');
+ if(!v||v.hasAttribute('data-autoplay'))return; // autoplay por scroll: lo maneja syncAuto en exclusiva
  const start=()=>{load(v);card.classList.add('playing');v.play().catch(()=>{});};
  if(b)b.addEventListener('click',start);
  v.addEventListener('play',()=>{card.classList.add('playing');
